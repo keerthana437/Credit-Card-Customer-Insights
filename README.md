@@ -35,6 +35,6 @@ Different charts are used to understand the data, including bar charts, pie char
 * `Project-1.ipynb` – Complete analysis and visualizations
 * `README.md` – Project documentation
 
-## 🚀 Conclusion
+## 👉 Conclusion
 
 This project demonstrates how Python can be used to clean, analyze, and visualize customer credit data to discover meaningful patterns and insights.
